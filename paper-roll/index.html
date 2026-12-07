@@ -54,7 +54,7 @@
 
   <!-- Embedded Preloaded Snapshot Data -->
   <script id="embedded-data" type="application/json">
-{"generated_at": "พร้อมนำเข้าไฟล์ Excel (Public Version)", "plan_date": "กรุณาอัปโหลดไฟล์แผนผลิตและ Stock เพื่อเริ่มคำนวณ", "files": {"bhs": "-", "isowa": "-", "yueli": "-", "stock": "-"}, "stock": [], "demands": []}
+{"generated_at": "Public Version V2.2.0 (2026-12-07 12:54)", "plan_date": "พร้อมนำเข้าไฟล์ Excel (BHS / ISOWA / YUELI / Stock RM)", "files": {"bhs": "-", "isowa": "-", "yueli": "-", "stock": "-"}, "stock": [], "demands": []}
   </script>
 
   <!-- React Application Logic -->
@@ -1691,11 +1691,12 @@
                   RM
                 </div>
                 <div>
-                  <h1 className="text-lg font-bold tracking-tight text-white flex items-center gap-2">
+                  <h1 className="text-lg font-bold tracking-tight text-white flex flex-wrap items-center gap-2">
                     Paper Roll Availability Checker
                     <span className="text-xs bg-sky-500/20 text-sky-300 border border-sky-400/30 px-2 py-0.5 rounded-full font-normal">
                       RM Warehouse
                     </span>
+                    <span id="app-version-badge" className="text-[11px] bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 px-2 py-0.5 rounded-full font-mono font-semibold">V2.2.0 | Build: 2026-12-07 12:54 | Deploy: 2026-12-07 12:54 | Commit: main@latest</span>
                   </h1>
                   <p className="text-xs text-slate-400">
                     แผนผลิต: <span className="text-sky-300 font-medium">{dataset.plan_date}</span> | คำนวณล่าสุด: <span className="text-slate-300">{dataset.generated_at}</span>
@@ -3645,7 +3646,7 @@
 
           {/* FOOTER */}
           <footer className="w-full px-4 sm:px-6 lg:px-8 py-4 border-t border-slate-200 text-center text-xs text-slate-500 bg-white">
-            Paper Roll Availability Checker &copy; {new Date().getFullYear()} – ฝ่ายคลังวัตถุดิบ (RM Warehouse) | โรงงานผลิตกระดาษลูกฟูก
+            Paper Roll Availability Checker <span id="app-footer-version" className="font-mono font-semibold text-slate-700">V2.2.0 | Build: 2026-12-07 12:54 | Deploy: 2026-12-07 12:54 | Commit: main@latest</span> &copy; {new Date().getFullYear()} – ฝ่ายคลังวัตถุดิบ (RM Warehouse) | โรงงานผลิตกระดาษลูกฟูก
           </footer>
         </div>
       );
